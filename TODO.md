@@ -4,6 +4,19 @@ Make a little character that lives in a tmux pane. It should be pleasant to
 watch even when nothing else is happening: walking, pausing, looking around and
 occasionally sleeping. This is a terminal program, not a desktop overlay.
 
+## Character redesign
+
+- Replace the cat with an original, cube-like abstract character. Look at
+  @khlorghaal on ArtStation for a sense of the user's taste, then give Comeji
+  its own visual identity.
+- Keep the 12×12 artwork grid and the 12×6 terminal content area.
+- First pass for review: hand-draw flipbook poses and use a small damped spring
+  to time the transitions. Make the moods readable in silhouette: rock onto
+  a corner when curious, fold down a layer when compacting, and settle flat
+  to sleep. Show the motion at pane size for review.
+- A tiny neural net can be a later experiment for timing or pose choice if it
+  earns its footprint.
+
 ## First version
 
 - Draw a 12×12 character from horizontal animation strips in `artwork.txt`;
